@@ -1,0 +1,26 @@
+# Questa simulation
+sim/work/
+sim/log/
+sim/coverage/
+sim/vsim.dbg/
+sim/transcript
+sim/modelsim.ini
+sim/run_test.v
+
+# Simulation output
+*.log
+*.wlf
+*.ucdb
+*.vcd
+*.out
+
+# License
+*.dat
+*.lic
+
+# Vim temporary files
+*.swp
+*.swo
+*~
+sim/vsim.dbg
+sim/Makefile_questa
